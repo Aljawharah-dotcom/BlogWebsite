@@ -1,0 +1,15 @@
+{% extends 'master.html' %}
+
+{% block content %}
+
+<h2>Comments</h2>
+
+<ul>
+{% for comment in comments %}
+    Post ID: {{ comment.post_id }} <br>
+    User ID: {{ comment.user_id }} <br>
+    Content: {{ comment.content }} <br><br>
+{% endfor %}
+</ul>
+
+{% endblock %}

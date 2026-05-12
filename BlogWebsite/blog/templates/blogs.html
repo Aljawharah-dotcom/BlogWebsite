@@ -1,0 +1,14 @@
+{% extends 'master.html' %}
+
+{% block content %}
+
+<h2>Blogs</h2>
+
+<ul>
+{% for blog in blogs %}
+    Title: {{ blog.title }} <br>
+    Content: {{ blog.content }} <br><br>
+{% endfor %}
+</ul>
+
+{% endblock %}
